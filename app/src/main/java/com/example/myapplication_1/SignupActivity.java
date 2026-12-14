@@ -16,11 +16,11 @@ public class SignupActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_login); // Ensure this matches your XML layout file
+        setContentView(R.layout.activity_signup);
 
-        edtEmail = findViewById(R.id.edtEmail);
-        edtPassword = findViewById(R.id.edtPassword);
-        btnLogin = findViewById(R.id.btnLogin);
+        edtEmail = findViewById(R.id.emailInput);
+        edtPassword = findViewById(R.id.passwordInput);
+        btnLogin = findViewById(R.id.loginButton);
 
         btnLogin.setOnClickListener(new View.OnClickListener() {
             @Override
@@ -31,8 +31,8 @@ public class SignupActivity extends AppCompatActivity {
                 // Implement your login validation logic here
                 // For demonstration, we'll assume any input is valid
 
-                Toast.makeText(LoginActivity.this, "Login successful!", Toast.LENGTH_SHORT).show();
-                Intent intent = new Intent(LoginActivity.this, LoginActivity.class);
+                Toast.makeText(SignupActivity.this, "Sign up successful!", Toast.LENGTH_SHORT).show();
+                Intent intent = new Intent(SignupActivity.this, LoginActivity.class);
                 startActivity(intent);
                 finish();
             }

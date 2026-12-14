@@ -20,7 +20,7 @@ public class HomeActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_checkout);  // Make sure this matches your XML file name
+        setContentView(R.layout.activity_home);
 
         // Bind views (sample bindings; optional for now unless needed for logic)
         searchBar = findViewById(R.id.searchBar); // You'll need to add android:id to the EditText

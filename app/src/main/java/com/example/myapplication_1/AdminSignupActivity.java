@@ -14,7 +14,7 @@ public class AdminSignupActivity extends AppCompatActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_signup);
+        setContentView(R.layout.activity_admin_signup);
 
         signupButton = findViewById(R.id.signupButton);
 
