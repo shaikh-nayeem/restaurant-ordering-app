@@ -1,0 +1,15 @@
+*.iml
+.gradle/
+.kotlin/
+.idea/
+build/
+captures/
+.DS_Store
+local.properties
+
+# Release files and signing keys
+*.apk
+*.aab
+*.jks
+*.keystore
+google-services.json
